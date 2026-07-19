@@ -1,0 +1,158 @@
+body, html{
+    padding: 0px;
+    margin: 0px;
+}
+
+
+
+
+#wrapper{
+    padding: 0px;
+    margin: 0px;
+}
+
+
+
+
+#page{
+    margin-right: auto;
+    margin-left: auto;
+    width: 1082px;
+}
+
+
+
+
+#page_header{
+    margin-top: 5px;
+    height: 113px;
+}
+
+
+
+
+#page_menu{
+    height: 26px;
+}
+
+
+
+
+#page_middle{
+    min-height: 600px;
+}
+
+
+
+
+#page_left{
+    margin-right: 10px;
+    margin-top: 10px;
+    height: 500px;
+    width: 227px;
+    float: left;
+}
+
+
+
+
+#page_center{
+    margin-top: 10px;
+    width: 605px;
+    float: left;
+}
+
+
+
+
+#page_right{
+    margin-left: 10px;
+    margin-top: 10px;
+    height: 500px;
+    width: 228px;
+    float: left;
+}
+
+
+
+
+#page_content{
+    min-height: 500px;
+    padding: 0px;
+    margin: 0px;
+}
+#page_content_top{
+    height: 216px;
+}
+#page_content_bottom{
+    margin-top: 10px;
+    height: 270px;
+}
+#page_content_left{
+    width: 490px;
+    float: left;
+}
+#page_content_right{
+    width: 100px;
+    float: right;
+}
+
+
+
+#content_header{
+    
+}
+#content_left{
+    width: 295px;
+    float: left;
+}
+#content_right{
+    width: 295px;
+    float: right;
+}
+
+
+
+
+#languages{
+    margin-left: 20px;
+    margin-top: 4px;
+    float: left;
+}
+#menu{
+    margin-left:200px;
+    margin-top: 6px;
+    float: left;
+}
+#social{
+    
+    margin-top: 4px;
+    float: right;
+}
+
+
+
+
+#area_riservata{
+  
+  width:222px;
+    position: fixed;
+    margin-left:-233px;
+    bottom: 0px;  
+}
+
+#richiedi_informazioni{
+    width:222px;
+    position: fixed;
+    margin-left: 615px;
+    bottom: 0px;
+}
+
+#footer1{
+  width:605px;
+  background:#fff;
+}
+
+.clear{
+    clear: both;
+}
